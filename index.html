@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>النسيج الذهبي</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+    direction: rtl;
+}
+
+header {
+    background: gold;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.product {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<header>🧵 متجر النسيج الذهبي</header>
+
+<div class="products">
+
+    <div class="product">
+        <h3>قماش حرير</h3>
+        <p>50 ريال</p>
+        <button onclick="buy()">شراء</button>
+    </div>
+
+    <div class="product">
+        <h3>قماش قطني</h3>
+        <p>30 ريال</p>
+        <button onclick="buy()">شراء</button>
+    </div>
+
+    <div class="product">
+        <h3>قماش مخمل</h3>
+        <p>70 ريال</p>
+        <button onclick="buy()">شراء</button>
+    </div>
+
+</div>
+
+<script>
+function buy(){
+    alert("تمت إضافة المنتج للسلة 🛒");
+}
+</script>
+
+</body>
+</html>
